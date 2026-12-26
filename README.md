@@ -33,7 +33,7 @@ As seguintes tecnologias foram selecionadas para complementar os conhecimentos a
 Curso destinado à aprendizagem de bases de dados, permitindo adquirir conhecimentos sobre criação, consulta e gestão de informações através da linguagem SQL.
 
 CURSO COMPLETO
-### 3.2. Learn Python 3 — Codecademy
+### 3.2. Learn Python 3 — Codecademy/Python for Programmers
 
 🔗 [Aceder ao curso](https://www.codecademy.com/learn/learn-python-3)
 
@@ -42,6 +42,8 @@ Curso inicialmente escolhido para aprender os fundamentos da linguagem Python e 
 **Nota sobre a aprendizagem:** Após iniciar o curso e realizar algumas atividades, verificou-se que a continuação dos conteúdos exigia uma subscrição paga. Por esse motivo, não foi possível continuar a aprendizagem através deste recurso.
 
 Como alternativa, foi escolhido o curso **Python for Programmers**, também disponível na Codecademy, para dar continuidade aos estudos através de um percurso com acesso gratuito.
+
+CURSO COMPLETO
 
 ### 3.3. Python for Web Development with Flask — OpenPython
 

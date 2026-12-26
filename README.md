@@ -32,6 +32,7 @@ As seguintes tecnologias foram selecionadas para complementar os conhecimentos a
 
 Curso destinado à aprendizagem de bases de dados, permitindo adquirir conhecimentos sobre criação, consulta e gestão de informações através da linguagem SQL.
 
+CURSO COMPLETO
 ### 3.2. Learn Python 3 — Codecademy
 
 🔗 [Aceder ao curso](https://www.codecademy.com/learn/learn-python-3)

@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>A Navalha — Barbearia Artesanal</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
 </head>
 <body>
   <header class="topo">
     <div class="container topo-conteudo">
-      <a href="index.html" class="logo">A Navalha</a>
+      <a href="{{ url_for('index') }}" class="logo">A Navalha</a>
       <nav class="menu">
-        <a href="index.html" class="ativo">Início</a>
+        <a href="{{ url_for('index') }}" class="ativo">Início</a>
         <a href="servicos.html">Serviços</a>
         <a href="marcacoes.html">Marcações</a>
         <a href="contactos.html">Contactos</a>
@@ -20,7 +20,7 @@
   </header>
 
   <main class="hero">
-    <img src="IMGS_barbearia/IMGEM_cinematica_barbeiro.jfif" alt="Barbeiro a trabalhar com cliente numa barbearia vintage" class="hero-imagem" />
+    <img src="{{ url_for('static', filename='img/IMGEM_cinematica_barbeiro.jfif') }}" alt="Barbeiro a trabalhar com cliente numa barbearia vintage" class="hero-imagem" />
 
     <div class="container hero-conteudo">
       <span class="tag">Barbearia Artesanal &amp; Estilo</span>

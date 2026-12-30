@@ -33,6 +33,7 @@ As seguintes tecnologias foram selecionadas para complementar os conhecimentos a
 Curso destinado à aprendizagem de bases de dados, permitindo adquirir conhecimentos sobre criação, consulta e gestão de informações através da linguagem SQL.
 
 CURSO CONCLUÍDO
+
 ### 3.2. Learn Python 3 — Codecademy/Python for Programmers
 
 🔗 [Aceder ao curso](https://www.codecademy.com/learn/learn-python-3)
@@ -52,6 +53,12 @@ CURSO CONCLUÍDO
 **Nota sobre a aprendizagem:** O curso foi concluído até ao limite dos conteúdos disponibilizados gratuitamente. Apesar de existirem algumas partes que exigiam uma subscrição paga, todos os conteúdos de acesso gratuito foram realizados, permitindo concluir a aprendizagem prevista dentro das possibilidades da plataforma.
 
 CURSO CONCLUÍDO
+
+### 3.4. Considerações sobre os Cursos
+
+- **SQL:** Foi um curso bastante tranquilo e rápido de concluir. Como já tinha uma boa base nesta área, não houve grandes dificuldades em perceber os conteúdos nem em realizar as atividades propostas.
+- **Python:** Também correu de forma tranquila. Como o curso inicial mais completo era pago, tive de mudar para uma alternativa gratuita que acabou por abordar apenas a parte mais inicial. Ainda assim, serviu para ganhar boas bases, mesmo sem avançar para conteúdos mais complexos.
+- **Flask:** Foi a parte mais desafiante, por ser uma tecnologia diferente e algo que nunca tinha utilizado antes. Surgiram algumas dificuldades e ainda ficaram algumas dúvidas por esclarecer, mas deu para construir uma base inicial e perceber como funciona no geral.
 
 ---
 
@@ -94,12 +101,11 @@ A plataforma deverá também permitir à barbearia gerir os serviços disponibil
 
 ---
 
-
 ### Estado atual dos estudos
 
-- **SQL:** Tecnologia selecionada para estudo. Concluído 
-- **Python:** Aprendizagem iniciada através da Codecademy. O curso inicial foi substituído pelo Python for Programmers devido à necessidade de subscrição paga do Learn Python 3. Concluído 
-- **Flask:** Curso selecionado para uma fase posterior da aprendizagem. Concluído 
+- **SQL:** Tecnologia selecionada para estudo. Concluído
+- **Python:** Aprendizagem iniciada através da Codecademy. O curso inicial foi substituído pelo Python for Programmers devido à necessidade de subscrição paga do Learn Python 3. Concluído
+- **Flask:** Curso selecionado para uma fase posterior da aprendizagem. Concluído
 
 ---
 

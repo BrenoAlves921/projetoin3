@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Navalha — Barbearia Artesanal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="{{ url_for('index') }}" class="logo">A Navalha</a>
+      <nav class="menu">
+        <a href="{{ url_for('index') }}" class="ativo">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="marcacoes.html">Marcações</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  {% block content %}{% endblock %}
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2023 A Navalha. Ambiente autêntico, serviço de excelência.</p>
+    </div>
+  </footer>
+</body>
+</html>

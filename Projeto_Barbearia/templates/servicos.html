@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="container">
+    <h1>Os nossos serviços</h1>
+    {% for servico in servicos %}
+      <article>
+        <h2>{{ servico.nome }}</h2>
+        <p>{{ servico.descricao }}</p>
+        <p>{{ "%.2f"|format(servico.preco)|replace(".", ",") }} €</p>
+        <p>{{ servico.duracao_min }} minutos</p>
+      </article>
+    {% else %}
+      <p>Não existem serviços disponíveis.</p>
+    {% endfor %}
+  </main>
+{% endblock %}

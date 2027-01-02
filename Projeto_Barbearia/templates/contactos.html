@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="contactos">
+    <div class="container">
+      <span class="tag">Estamos por aqui</span>
+      <h1>Contactos</h1>
+      <p class="contactos-introducao">
+        Visite a A Navalha ou entre em contacto connosco. Será um prazer recebê-lo.
+      </p>
+
+      <div class="contactos-grelha">
+        <section class="contactos-cartao">
+          <h2>Morada</h2>
+          <address>
+            Rua da Barbearia, 12<br />
+            1100-001 Lisboa
+          </address>
+        </section>
+
+        <section class="contactos-cartao">
+          <h2>Telefone</h2>
+          <p><a href="tel:+351211234567">+351 21 123 45 67</a></p>
+        </section>
+
+        <section class="contactos-cartao">
+          <h2>Email</h2>
+          <p><a href="mailto:geral@anavalha.pt">geral@anavalha.pt</a></p>
+        </section>
+
+        <section class="contactos-cartao">
+          <h2>Horário de funcionamento</h2>
+          <ul class="contactos-horario">
+            <li><span>Segunda a sexta</span><span>09:00–19:00</span></li>
+            <li><span>Sábado</span><span>09:00–17:00</span></li>
+            <li><span>Domingo</span><span>Encerrado</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+{% endblock %}

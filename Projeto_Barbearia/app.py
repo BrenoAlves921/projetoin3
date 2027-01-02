@@ -22,5 +22,10 @@ def servicos():
     return render_template("servicos.html", servicos=servicos)
 
 
+@app.route("/contactos")
+def contactos():
+    return render_template("contactos.html")
+
+
 if __name__ == "__main__":
     app.run()

@@ -198,3 +198,68 @@ body {
     padding: 60px 0;
   }
 }
+
+.contactos {
+  flex: 1;
+  padding: 70px 0;
+}
+
+.contactos h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.contactos-introducao {
+  color: var(--cor-texto-secundario);
+  margin-bottom: 35px;
+}
+
+.contactos-grelha {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contactos-cartao {
+  background-color: var(--bg-cor-secundaria);
+  border: 1px solid #2d333b;
+  border-left: 3px solid var(--cor-destaque);
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.contactos-cartao h2 {
+  color: var(--cor-destaque);
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.contactos-cartao address {
+  font-style: normal;
+}
+
+.contactos-cartao a {
+  color: var(--cor-texto-principal);
+  text-decoration: none;
+}
+
+.contactos-cartao a:hover {
+  color: var(--cor-hover-btn);
+}
+
+.contactos-horario {
+  list-style: none;
+}
+
+.contactos-horario li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .contactos-grelha {
+    grid-template-columns: 1fr;
+  }
+}

@@ -31,6 +31,11 @@ def contactos():
     return render_template("contactos.html")
 
 
+@app.route("/historia")
+def historia():
+    return render_template("historia.html")
+
+
 @app.route("/login", methods=["GET", "POST"])
 def login():
     if session.get("barbeiro_id"):

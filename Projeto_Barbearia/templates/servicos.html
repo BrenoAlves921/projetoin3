@@ -1,17 +1,28 @@
 {% extends "base.html" %}
 
 {% block content %}
-  <main class="container">
-    <h1>Os nossos serviços</h1>
-    {% for servico in servicos %}
-      <article>
-        <h2>{{ servico.nome }}</h2>
-        <p>{{ servico.descricao }}</p>
-        <p>{{ "%.2f"|format(servico.preco)|replace(".", ",") }} €</p>
-        <p>{{ servico.duracao_min }} minutos</p>
-      </article>
-    {% else %}
-      <p>Não existem serviços disponíveis.</p>
-    {% endfor %}
+  <main class="servicos-pagina">
+    <div class="container">
+      <header class="servicos-cabecalho">
+        <span class="tag">Cuidado e precisão</span>
+        <h1>Os nossos serviços</h1>
+        <p>Clássicos da barbearia, feitos com atenção a cada detalhe.</p>
+      </header>
+
+      <div class="servicos-grelha">
+        {% for servico in servicos %}
+          <article class="servico-cartao">
+            <h2>{{ servico.nome }}</h2>
+            <p class="servico-descricao">{{ servico.descricao }}</p>
+            <div class="servico-detalhes">
+              <span class="servico-preco">{{ "%.2f"|format(servico.preco)|replace(".", ",") }} €</span>
+              <span class="servico-duracao">{{ servico.duracao_min }} minutos</span>
+            </div>
+          </article>
+        {% else %}
+          <p class="servicos-vazios">Não existem serviços disponíveis.</p>
+        {% endfor %}
+      </div>
+    </div>
   </main>
 {% endblock %}

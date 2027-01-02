@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="historia">
+    <section class="historia-capa">
+      <div class="container">
+        <span class="tag">Lisboa · Desde 2018</span>
+        <h1>Uma navalha, uma cidade e uma cadeira à espera.</h1>
+        <p>
+          A Navalha nasceu para devolver tempo e cuidado ao ritual de barbearia:
+          um lugar onde as conversas fluem sem pressa e cada detalhe tem propósito.
+        </p>
+      </div>
+    </section>
+
+    <section class="historia-secao">
+      <div class="container historia-origem">
+        <div>
+          <span class="tag">A origem</span>
+          <h2>Um espaço de bairro, feito para durar.</h2>
+        </div>
+        <div class="historia-texto">
+          <p>
+            Em 2018, numa rua antiga da Mouraria, abriu as portas uma pequena
+            barbearia com uma ideia simples: combinar a mestria clássica com a
+            hospitalidade lisboeta. O primeiro espelho, a madeira recuperada e a
+            navalha herdada do avô deram forma à casa.
+          </p>
+          <p>
+            Desde então, vizinhos e visitantes sentam-se na mesma cadeira. Há
+            histórias que começam com um corte e acabam numa conversa — e voltam
+            connosco na visita seguinte.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="historia-secao historia-ritual">
+      <div class="container historia-ritual-conteudo">
+        <div class="historia-ritual-intro">
+          <span class="tag">O nosso ritual</span>
+          <h2>Toalha quente. Respire fundo. O resto pode esperar.</h2>
+          <p>
+            Antes do acabamento à navalha, uma toalha quente envolve o rosto e
+            amacia a pele. É um gesto antigo, mas continua a ser o nosso convite
+            para abrandar por alguns minutos.
+          </p>
+        </div>
+        <ol class="historia-ritual-passos">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Preparar</h3>
+              <p>A toalha quente abre o ritual e prepara a pele com conforto.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Cuidar</h3>
+              <p>O barbeiro escolhe o cuidado certo para o seu cabelo e barba.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Finalizar</h3>
+              <p>A navalha e o acabamento dão o último toque, sem pressa.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="historia-secao">
+      <div class="container">
+        <header class="historia-equipa-cabecalho">
+          <span class="tag">Quem cuida de si</span>
+          <h2>Uma equipa, o mesmo cuidado.</h2>
+        </header>
+        <div class="historia-equipa">
+          <article class="barbeiro-cartao">
+            <div class="barbeiro-iniciais" aria-hidden="true">TM</div>
+            <h3>Tiago Mendes</h3>
+            <p class="barbeiro-especialidade">Corte clássico</p>
+            <p>
+              Acredita que um bom corte começa por ouvir. Traz precisão e
+              tranquilidade a cada visita.
+            </p>
+          </article>
+          <article class="barbeiro-cartao">
+            <div class="barbeiro-iniciais" aria-hidden="true">RC</div>
+            <h3>Rafael Costa</h3>
+            <p class="barbeiro-especialidade">Barba e acabamento</p>
+            <p>
+              Gosta dos detalhes da navalha e do ritual da toalha quente —
+              pequenos gestos que fazem toda a diferença.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="historia-convite">
+      <div class="container">
+        <span class="tag">A cadeira está pronta</span>
+        <h2>Venha conhecer A Navalha.</h2>
+        <a class="btn-principal" href="{{ url_for('marcacoes') }}">Marcar uma visita</a>
+      </div>
+    </section>
+  </main>
+{% endblock %}

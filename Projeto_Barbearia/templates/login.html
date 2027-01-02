@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="login">
+    <div class="container">
+      <section class="login-cartao">
+        <span class="tag">Área reservada</span>
+        <h1>Entrar na agenda</h1>
+        <p class="login-introducao">Aceda à agenda privada da barbearia.</p>
+
+        {% if mensagem %}
+          <div class="marcacoes-mensagem mensagem-erro" role="alert" aria-live="polite">
+            {{ mensagem }}
+          </div>
+        {% endif %}
+
+        <form class="login-formulario" method="post" action="{{ url_for('login') }}">
+          <div class="marcacoes-campo">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" value="{{ email }}" autocomplete="username" required />
+          </div>
+          <div class="marcacoes-campo">
+            <label for="senha">Senha</label>
+            <input id="senha" name="senha" type="password" autocomplete="current-password" required />
+          </div>
+          <button class="btn-principal" type="submit">Entrar</button>
+        </form>
+      </section>
+    </div>
+  </main>
+{% endblock %}

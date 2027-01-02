@@ -50,6 +50,23 @@
           </div>
 
           <div class="marcacoes-campo">
+            <label for="barbeiro_id">Barbeiro</label>
+            <select id="barbeiro_id" name="barbeiro_id" required>
+              <option value="" disabled {% if not form_data.barbeiro_id %}selected{% endif %}>Escolha um barbeiro</option>
+              {% for barbeiro in barbeiros %}
+                <option
+                  value="{{ barbeiro.id }}"
+                  {% if barbeiro.id|string == form_data.barbeiro_id %}selected{% endif %}
+                >
+                  {{ barbeiro.nome }}
+                </option>
+              {% else %}
+                <option value="" disabled>Não existem barbeiros disponíveis</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="marcacoes-campo">
             <label for="data_marcacao">Data</label>
             <input id="data_marcacao" name="data_marcacao" type="date" value="{{ form_data.data_marcacao }}" required />
           </div>

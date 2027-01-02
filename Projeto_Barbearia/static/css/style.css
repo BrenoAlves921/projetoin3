@@ -361,3 +361,118 @@ body {
     padding: 20px;
   }
 }
+
+.agenda {
+  flex: 1;
+  padding: 70px 0;
+}
+
+.agenda-cabecalho {
+  margin-bottom: 28px;
+}
+
+.agenda-cabecalho h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.agenda-cabecalho p {
+  color: var(--cor-texto-secundario);
+}
+
+.agenda-tabela-wrapper {
+  overflow-x: auto;
+  border: 1px solid #2d333b;
+  border-radius: 4px;
+  background-color: var(--bg-cor-secundaria);
+}
+
+.agenda-tabela {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.agenda-tabela th,
+.agenda-tabela td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #2d333b;
+  vertical-align: middle;
+}
+
+.agenda-tabela th {
+  color: var(--cor-texto-secundario);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.agenda-tabela tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.agenda-tabela tbody tr:hover {
+  background-color: #2a2f38;
+}
+
+.agenda-estado {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.agenda-estado-pendente {
+  background-color: #3b3340;
+  color: #e4c8f0;
+}
+
+.agenda-estado-confirmada {
+  background-color: #1d3b3b;
+  color: #a8e6df;
+}
+
+.agenda-estado-cancelada {
+  background-color: #472b2c;
+  color: #f1bcbc;
+}
+
+.agenda-acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.agenda-acao {
+  border: 0;
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+
+.agenda-acao-confirmar {
+  background-color: var(--cor-destaque);
+}
+
+.agenda-acao-cancelar {
+  background-color: #704044;
+}
+
+.agenda-acao:hover {
+  filter: brightness(1.2);
+}
+
+.agenda-vazia {
+  color: var(--cor-texto-secundario);
+  padding: 28px !important;
+  text-align: center;
+}

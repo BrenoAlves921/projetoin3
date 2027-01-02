@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="agenda">
+    <div class="container">
+      <header class="agenda-cabecalho">
+        <span class="tag">Gestão da barbearia</span>
+        <h1>Agenda</h1>
+        <p>Consulte, confirme ou cancele as marcações.</p>
+      </header>
+
+      <div class="agenda-tabela-wrapper">
+        <table class="agenda-tabela">
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Cliente</th>
+              <th scope="col">Telefone</th>
+              <th scope="col">Serviço</th>
+              <th scope="col">Preço</th>
+              <th scope="col">Data</th>
+              <th scope="col">Hora</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for marcacao in marcacoes %}
+              <tr>
+                <td>{{ marcacao.id }}</td>
+                <td>{{ marcacao.cliente_nome }}</td>
+                <td>{{ marcacao.telefone }}</td>
+                <td>{{ marcacao.servico_nome }}</td>
+                <td>{{ "%.2f"|format(marcacao.preco)|replace(".", ",") }} €</td>
+                <td>{{ marcacao.data_marcacao }}</td>
+                <td>{{ marcacao.hora_marcacao }}</td>
+                <td>
+                  <span class="agenda-estado agenda-estado-{{ marcacao.estado }}">
+                    {{ marcacao.estado|capitalize }}
+                  </span>
+                </td>
+                <td>
+                  <div class="agenda-acoes">
+                    <form method="post" action="{{ url_for('alterar_estado_marcacao', marcacao_id=marcacao.id) }}">
+                      <input type="hidden" name="estado" value="confirmada" />
+                      <button class="agenda-acao agenda-acao-confirmar" type="submit">
+                        Confirmar
+                      </button>
+                    </form>
+                    <form method="post" action="{{ url_for('alterar_estado_marcacao', marcacao_id=marcacao.id) }}">
+                      <input type="hidden" name="estado" value="cancelada" />
+                      <button class="agenda-acao agenda-acao-cancelar" type="submit">
+                        Cancelar
+                      </button>
+                    </form>
+                  </div>
+                </td>
+              </tr>
+            {% else %}
+              <tr>
+                <td class="agenda-vazia" colspan="9">Ainda não existem marcações.</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+{% endblock %}

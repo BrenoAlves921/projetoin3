@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request
+from flask import Flask, abort, redirect, render_template, request, url_for
 from db import get_db_connection
 
 app = Flask(__name__)
@@ -25,6 +25,57 @@ def servicos():
 @app.route("/contactos")
 def contactos():
     return render_template("contactos.html")
+
+
+@app.route("/agenda")
+def agenda():
+    connection = get_db_connection()
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute(
+                """
+                SELECT
+                    marcacoes.id,
+                    clientes.nome AS cliente_nome,
+                    clientes.telefone,
+                    servicos.nome AS servico_nome,
+                    servicos.preco,
+                    DATE_FORMAT(marcacoes.data_marcacao, '%d/%m/%Y')
+                        AS data_marcacao,
+                    TIME_FORMAT(marcacoes.hora_marcacao, '%H:%i')
+                        AS hora_marcacao,
+                    marcacoes.estado
+                FROM marcacoes
+                JOIN clientes ON marcacoes.cliente_id = clientes.id
+                JOIN servicos ON marcacoes.servico_id = servicos.id
+                ORDER BY marcacoes.data_marcacao, marcacoes.hora_marcacao
+                """
+            )
+            marcacoes = cursor.fetchall()
+    finally:
+        connection.close()
+
+    return render_template("agenda.html", marcacoes=marcacoes)
+
+
+@app.route("/agenda/<int:marcacao_id>/estado", methods=["POST"])
+def alterar_estado_marcacao(marcacao_id):
+    estado = request.form.get("estado", "")
+    if estado not in ("confirmada", "cancelada"):
+        abort(400, description="Estado de marcação inválido.")
+
+    connection = get_db_connection()
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute(
+                "UPDATE marcacoes SET estado = %s WHERE id = %s",
+                (estado, marcacao_id),
+            )
+        connection.commit()
+    finally:
+        connection.close()
+
+    return redirect(url_for("agenda"))
 
 
 @app.route("/marcacoes", methods=["GET", "POST"])

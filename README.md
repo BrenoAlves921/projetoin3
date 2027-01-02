@@ -110,3 +110,23 @@ A plataforma deverá também permitir à barbearia gerir os serviços disponibil
 ---
 
 *Documento de acompanhamento e planeamento do projeto académico.*
+
+## Como executar o projeto localmente
+
+1. No XAMPP Control Panel, inicia o **MySQL**. Inicia também o **Apache** para aceder ao phpMyAdmin.
+2. Abre `http://localhost/phpmyadmin`, seleciona **Importar** e escolhe `Projeto_Barbearia/database/schema.sql`. O script cria a base de dados `barbearia_db` e as tabelas necessárias.
+3. No terminal, entra na pasta `Projeto_Barbearia` e instala as dependências:
+
+   ```bash
+   py -m pip install -r requirements.txt
+   ```
+
+   Se `py` não estiver disponível, usa `python -m pip install -r requirements.txt`.
+
+4. Ainda dentro de `Projeto_Barbearia`, inicia o servidor:
+
+   ```bash
+   py app.py
+   ```
+
+   Em alternativa, usa `python app.py`. Depois abre [http://127.0.0.1:5000/](http://127.0.0.1:5000/) no navegador.

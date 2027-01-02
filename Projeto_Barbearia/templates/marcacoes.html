@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <main class="marcacoes">
+    <div class="container">
+      <header class="marcacoes-cabecalho">
+        <span class="tag">Reserve o seu momento</span>
+        <h1>Marcações</h1>
+        <p>Preencha os seus dados e escolha o serviço e horário pretendidos.</p>
+      </header>
+
+      {% if mensagem %}
+        <div class="marcacoes-mensagem mensagem-{{ tipo_mensagem }}" role="status" aria-live="polite">
+          {{ mensagem }}
+        </div>
+      {% endif %}
+
+      <form class="marcacoes-formulario" method="post" action="{{ url_for('marcacoes') }}">
+        <div class="marcacoes-campos">
+          <div class="marcacoes-campo">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" maxlength="100" value="{{ form_data.nome }}" required />
+          </div>
+
+          <div class="marcacoes-campo">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" maxlength="20" value="{{ form_data.telefone }}" required />
+          </div>
+
+          <div class="marcacoes-campo">
+            <label for="email">Email <span>(opcional)</span></label>
+            <input id="email" name="email" type="email" maxlength="120" value="{{ form_data.email }}" />
+          </div>
+
+          <div class="marcacoes-campo">
+            <label for="servico_id">Serviço</label>
+            <select id="servico_id" name="servico_id" required>
+              <option value="" disabled {% if not form_data.servico_id %}selected{% endif %}>Escolha um serviço</option>
+              {% for servico in servicos %}
+                <option
+                  value="{{ servico.id }}"
+                  {% if servico.id|string == form_data.servico_id %}selected{% endif %}
+                >
+                  {{ servico.nome }} — {{ "%.2f"|format(servico.preco)|replace(".", ",") }} €
+                </option>
+              {% else %}
+                <option value="" disabled>Não existem serviços disponíveis</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="marcacoes-campo">
+            <label for="data_marcacao">Data</label>
+            <input id="data_marcacao" name="data_marcacao" type="date" value="{{ form_data.data_marcacao }}" required />
+          </div>
+
+          <div class="marcacoes-campo">
+            <label for="hora_marcacao">Hora</label>
+            <input id="hora_marcacao" name="hora_marcacao" type="time" value="{{ form_data.hora_marcacao }}" required />
+          </div>
+        </div>
+
+        <button class="btn-principal" type="submit">Confirmar marcação</button>
+      </form>
+    </div>
+  </main>
+{% endblock %}

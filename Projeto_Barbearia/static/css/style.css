@@ -263,3 +263,101 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.marcacoes {
+  flex: 1;
+  padding: 70px 0;
+}
+
+.marcacoes-cabecalho {
+  margin-bottom: 28px;
+}
+
+.marcacoes-cabecalho h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.marcacoes-cabecalho p {
+  color: var(--cor-texto-secundario);
+}
+
+.marcacoes-formulario {
+  max-width: 760px;
+  background-color: var(--bg-cor-secundaria);
+  border: 1px solid #2d333b;
+  border-radius: 4px;
+  padding: 28px;
+}
+
+.marcacoes-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.marcacoes-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.marcacoes-campo label {
+  font-weight: 600;
+}
+
+.marcacoes-campo label span {
+  color: var(--cor-texto-secundario);
+  font-weight: 400;
+}
+
+.marcacoes-campo input,
+.marcacoes-campo select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #3a414c;
+  border-radius: 4px;
+  background-color: var(--bg-cor-principal);
+  color: var(--cor-texto-principal);
+  font: inherit;
+  padding: 9px 12px;
+}
+
+.marcacoes-campo input:focus,
+.marcacoes-campo select:focus {
+  border-color: var(--cor-destaque);
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 1px;
+}
+
+.marcacoes-mensagem {
+  max-width: 760px;
+  margin-bottom: 20px;
+  border: 1px solid;
+  border-radius: 4px;
+  padding: 14px 18px;
+}
+
+.mensagem-erro {
+  border-color: #a94442;
+  background-color: #382425;
+  color: #ffd7d5;
+}
+
+.mensagem-sucesso {
+  border-color: var(--cor-destaque);
+  background-color: var(--bg-cor-secundaria);
+  color: var(--cor-texto-principal);
+}
+
+@media (max-width: 600px) {
+  .marcacoes-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .marcacoes-formulario {
+    padding: 20px;
+  }
+}
